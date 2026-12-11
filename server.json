@@ -1,8 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "com.jvlangai/relay-monitor",
-  "title": "Jvlang AI Relay Monitor (Read-Only Remote & CLI MCP)",
-  "description": "Zero-install remote Streamable HTTP & stdio read-only MCP server to query daily survival status, consecutive outage warnings, and public pricing across 775+ AI API relay providers (360 online / 46.5%, 413 outage warnings).",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.2eu55/jvlang-relay-cli",
+  "title": "JvLang AI Relay Monitor (Read-Only Remote & CLI MCP)",
+  "description": "Zero-dependency read-only Streamable HTTP & stdio MCP server exposing daily uptime, 3+ day outage alerts, and official Dec-2026 model pricing benchmarks across 775 third-party LLM API relays (360 online / 46.5%).",
   "version": "2026.12.11",
   "websiteUrl": "https://jvlangai.com/alive",
   "repository": {
@@ -17,7 +17,7 @@
   ],
   "packages": [
     {
-      "registry_type": "npm",
+      "registryType": "npm",
       "identifier": "github:2EU55/jvlang-relay-cli",
       "version": "2026.12.11",
       "transport": {
@@ -27,9 +27,9 @@
   ],
   "capabilities": {
     "tools": [
-      "check_relay_status",
-      "get_cheapest_model",
-      "list_stable_relays"
+      "get_relay_summary",
+      "list_stable_relays",
+      "check_relay_domain"
     ],
     "readOnly": true,
     "authentication": "none"

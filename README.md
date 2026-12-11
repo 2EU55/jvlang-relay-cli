@@ -72,10 +72,20 @@ npx github:2EU55/jvlang-relay-cli check 1xm.ai
 | OneXModel | `1xm.ai` | 连续 50 天失联预警 | 0 | — | [失联档案](https://jvlangai.com/station/1xm-ai?utm_source=github_cli_readme&utm_campaign=g1030-20) |
 | 4sapi | `4sapi.com` | 连续 50 天失联预警 | 0 | — | [失联档案](https://jvlangai.com/station/4sapi-com?utm_source=github_cli_readme&utm_campaign=g1030-20) |
 
-## 4. 三轨防踩坑权威入口
+## 4. 2026-12 旗舰模型官方美元基准价 & MCP 故障转移开放数据集
 
-- **实时存活榜（775 家每日 06:00 更新）**：[https://jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_cli_readme&utm_campaign=g1030-20)
-- **稳定低价专区**：[Claude API 稳定榜](https://jvlangai.com/best/claude-api?utm_source=github_cli_readme&utm_campaign=g1030-20) · [Codex / GPT-5 稳定榜](https://jvlangai.com/best/codex-api?utm_source=github_cli_readme&utm_campaign=g1030-20) · [Gemini 稳定榜](https://jvlangai.com/best/gemini-api?utm_source=github_cli_readme&utm_campaign=g1030-20)
-- **合规云大厂 Coding Plan 保底**：[阿里云百炼 Token Plan 直达](https://jvlangai.com/go/aliyun-coding-plan)
-- **免折腾成品号/代充**：[https://jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github_cli_readme&utm_campaign=g1030-20)
+| Model | Official In / Out (1M) | Cache Read | Live Relays (2026-12-11) | Live Benchmark |
+| :--- | :--- | :--- | :---: | :--- |
+| **Claude Opus 5.5** | $5.00 / $25.00 | $0.50 | 235 | [jvlangai.com/models/claude-opus-5-5](https://jvlangai.com/models/claude-opus-5-5?utm_source=github_cli_readme&utm_campaign=g1030-29) |
+| **Claude Sonnet 5.5** | $3.00 / $15.00 | $0.30 | 201 | [jvlangai.com/models/claude-sonnet-5-5](https://jvlangai.com/models/claude-sonnet-5-5?utm_source=github_cli_readme&utm_campaign=g1030-29) |
+| **Gemini 4 Argon** | $4.00 / $20.00 | $0.40 | 157 | [jvlangai.com/models/gemini-4-argon](https://jvlangai.com/models/gemini-4-argon?utm_source=github_cli_readme&utm_campaign=g1030-29) |
+| **Gemini 3.8 Flash** | $0.75 / $3.75 (2x Jan 1, 2027) | $0.075 | 209 | [jvlangai.com/models/gemini-3-8-flash](https://jvlangai.com/models/gemini-3-8-flash?utm_source=github_cli_readme&utm_campaign=g1030-29) |
+| **DeepSeek V4 Pro** | $1.32 / $3.96 (50% off-peak) | $0.044 | 189 | [jvlangai.com/models/deepseek-v4-pro](https://jvlangai.com/models/deepseek-v4-pro?utm_source=github_cli_readme&utm_campaign=g1030-29) |
+| **GLM-5.3 (1M)** | $1.40 / $4.40 | $0.26 | 205 | [jvlangai.com/models/glm-5-3](https://jvlangai.com/models/glm-5-3?utm_source=github_cli_readme&utm_campaign=g1030-29) |
+
+## 5. 开放数据源与开发者工具入口
+
+- **实时存活监控（775 家每日 06:00 更新）**：[https://jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_cli_readme&utm_campaign=g1030-29)
+- **零上传配置生成器（Cline / Codex / Claude Code）**：[https://jvlangai.com/tools/config-generator](https://jvlangai.com/tools/config-generator?utm_source=github_cli_readme&utm_campaign=g1030-29)
+- **开放脱敏 Failover JSON 与 16 旗舰 CSV**：[Failover JSON](https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-mcp-cline-failover-template.json) · [16-Model CSV](https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-flagship-official-vs-relay-summary.csv)
 - **全站 RSS 2.0 订阅**：[https://jvlangai.com/feed.xml](https://jvlangai.com/feed.xml)
