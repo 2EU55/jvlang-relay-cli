@@ -1,0 +1,18 @@
+{
+  "name": "jvlangai/relay-check",
+  "description": "Read-only LLM API relay daily uptime summary helper (775 monitored providers, jvlangai.com/alive)",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://jvlangai.com/alive",
+  "require": {
+    "php": ">=8.1"
+  },
+  "keywords": [
+    "llm",
+    "api-relay",
+    "claude",
+    "openai",
+    "uptime",
+    "mcp"
+  ]
+}

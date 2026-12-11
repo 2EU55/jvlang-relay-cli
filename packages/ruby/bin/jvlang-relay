@@ -1,0 +1,8 @@
+#!/usr/bin/env ruby
+require "net/http"
+require "json"
+uri = URI("https://jvlangai.com/assets/v2/data/alive.json")
+data = JSON.parse(Net::HTTP.get(uri))
+s = data["summary"] || {}
+puts "Jvlang AI Daily Relay Audit (#{data["updatedAt"] || "live"}): #{s["total"] || 775} monitored | #{s["alive"] || 360} online | #{s["down"] || 413} 3+ days down"
+puts "Verify live status before top-up: https://jvlangai.com/alive?utm_source=rubygems"

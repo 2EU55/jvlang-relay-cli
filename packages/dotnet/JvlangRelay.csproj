@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageId>JvlangAI.RelayCheck</PackageId>
+    <Version>0.2.0</Version>
+    <Authors>Jvlang AI</Authors>
+    <Description>Zero-dependency read-only CLI to check 775 LLM API relay daily uptime (jvlangai.com/alive).</Description>
+    <PackageProjectUrl>https://jvlangai.com/alive</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/2EU55/jvlang-relay-cli</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+</Project>
