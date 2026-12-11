@@ -114,3 +114,11 @@ console.log(health);
 - JSR manifest: `jsr.json` (`@jvlang/relay-cli`, MIT)
 - Official MCP Registry schema: `server.json` (`2025-12-11`)
 - Live 775-relay uptime board: https://jvlangai.com/alive
+
+## Privacy, Self-Hosting & EU GDPR Compliance (MIT License)
+
+- **100% Open-Source & Self-Hostable**: Pure zero-dependency ESM JavaScript (`Node.js` / `Deno`), licensed under MIT.
+- **Zero Telemetry & Zero Credential Access**: Never collects user IPs, prompts, or API keys; only reads public aggregate uptime/pricing JSON.
+- **EU/EEA Friendly**: Includes built-in VAT calculation (`19% DE MwSt` / `20% FR TVA`) and L1–L3 relay spoofing audit checklists for European teams running Dify, n8n, Cursor, or OpenCode.
+- **New Dec 2026 Flagship Coverage**: Tracks live official vs relay rates for `GPT-6.2 Astra/Sol`, `Gemini 4 (Hydrogen/Neon/Carbon/Argon)`, `Claude Fable 5.2`, `Claude Opus/Sonnet 5.5`, and `GLM 5.4`.
+
