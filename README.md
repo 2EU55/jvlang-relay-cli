@@ -88,7 +88,7 @@ npx github:2EU55/jvlang-relay-cli check 1xm.ai
 | **MiniMax M4** (2026-12-03) | $0.80 / $3.10 | 1.00M | [jvlangai.com/models/minimax-m4](https://jvlangai.com/models/minimax-m4?utm_source=github_cli_readme&utm_campaign=wave37) |
 | **DeepSeek V4.1 Flash** (2026-10-17) | $0.045 / $0.25 | 1.05M | [jvlangai.com/models/deepseek-v4-1-flash](https://jvlangai.com/models/deepseek-v4-1-flash?utm_source=github_cli_readme&utm_campaign=wave37) |
 
-- **EEA 零上传交互计算器（DE 19% MwSt / FR 20% TVA / EN / ZH）**：[Subscription vs API Breakeven](https://2eu55.github.io/ai-api-relay-monitor/subscription-vs-api-breakeven-2026-en.html) · [1M-Context Cache Simulator](https://2eu55.github.io/ai-api-relay-monitor/1m-context-window-api-pricing-2026-en.html)
+- **EEA 零上传交互计算器（DE 19% MwSt / FR 20% TVA / EN / ZH）**：[IDE BYOK Cost & Config](https://2eu55.github.io/ai-api-relay-monitor/ide-byok-flagship-cost-2026-en.html) · [Reasoning & Batch 50% Simulator](https://2eu55.github.io/ai-api-relay-monitor/reasoning-batch-api-cost-2026-en.html) · [Subscription vs API Breakeven](https://2eu55.github.io/ai-api-relay-monitor/subscription-vs-api-breakeven-2026-en.html) · [1M-Context Cache Simulator](https://2eu55.github.io/ai-api-relay-monitor/1m-context-window-api-pricing-2026-en.html)
 
 ## 5. 开放数据源与开发者工具入口
 
@@ -131,6 +131,7 @@ console.log(health);
 
 ## 2026-12-12 Live Flagship & Zero-Fee Audit Update
 
-- **Synced 317 Models Official USD Baselines (2026-12-12)**: GPT-6.2 Astra (/), GPT-6.2 Sol (/), Gemini 4 Hydrogen (.5/.5), Gemini 4 Neon (/), Gemini 4 Carbon/Argon (/), Claude Opus 5.5 (/), Claude Sonnet 5.5 (/), Qwen4 Max (.425/.275), GLM 5.4 (.4/.4), MiniMax M4 (.8/.1).
+- **Synced 317 Models Official USD Baselines (2026-12-12)**: GPT-6.2 Astra ($8/$40), GPT-6.2 Sol ($2/$10), Gemini 4 Hydrogen ($1.5/$7.5), Gemini 4 Neon ($3/$15), Gemini 4 Carbon/Argon ($4/$20), Claude Fable/Mythos 5.2 ($8/$40), Claude Opus 5.5 ($4/$20), Claude Sonnet 5.5 ($2/$10), Qwen4 Max ($1.425/$4.275), GLM 5.4 ($1.4/$4.4), MiniMax M4 ($0.8/$3.1), Kimi K3.1 Pro ($0.253/$8.1), DeepSeek V4.1 Flash ($0.05/$0.48).
+- **Zero-Upload IDE BYOK & Reasoning/Batch Simulators (DE 19% MwSt / FR 20% TVA)**: https://2eu55.github.io/ai-api-relay-monitor/ide-byok-flagship-cost-2026-en.html · https://2eu55.github.io/ai-api-relay-monitor/reasoning-batch-api-cost-2026-en.html
 - **Zero-Upload Local ccusage JSON Auditor (GDPR/DSGVO)**: https://2eu55.github.io/ai-api-relay-monitor/ccusage-claude-5h-limit-audit-2026-en.html
 - **OpenRouter 5.5% Credit Fee vs 0%-Fee Routing Benchmark**: https://2eu55.github.io/ai-api-relay-monitor/openrouter-55-fee-alternatives-2026-en.html
