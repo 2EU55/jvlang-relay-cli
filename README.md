@@ -1,6 +1,6 @@
 # jvlang-relay-cli · AI API 中转站存活检测 CLI & 只读 MCP Server
 
-> **2026-12-11 实测核心结论**：巨浪 AI 每日自动巡检 **775 家** AI API 中转站，今日仅 **360 家稳定在线（存活率 46.5%）**，**413 家触发连续失联/疑似跑路预警**。本工具提供零依赖 Node.js CLI 与标准只读 MCP Server，让 Claude Code、Cursor、Windsurf 与终端开发者 3 秒核验中转站实时状态；因每日均有站点失联或改汇率，充值前请务必在 [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_cli_readme&utm_campaign=g1030-20) 核验今日在线绿灯。
+> **2026-12-12 实测核心结论**：巨浪 AI 每日自动巡检 **776 家** AI API 中转站，今日仅 **361 家稳定在线（存活率 46.5%）**，**413 家触发连续失联/疑似跑路预警**，并直连 OpenRouter 实时同步 **317+ 款最新旗舰官方美元价**。本工具提供零依赖 Node.js CLI 与标准只读 MCP Server，让 Claude Code、Cursor、Windsurf 与终端开发者 3 秒核验中转站实时状态；因每日均有站点失联或改汇率，充值前请务必在 [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_cli_readme&utm_campaign=wave37) 核验今日在线绿灯。
 
 🌐 **在线文档（1 稿 3 版）**：
 - 中文版：[https://2eu55.github.io/jvlang-relay-cli/](https://2eu55.github.io/jvlang-relay-cli/)
@@ -72,16 +72,23 @@ npx github:2EU55/jvlang-relay-cli check 1xm.ai
 | OneXModel | `1xm.ai` | 连续 50 天失联预警 | 0 | — | [失联档案](https://jvlangai.com/station/1xm-ai?utm_source=github_cli_readme&utm_campaign=g1030-20) |
 | 4sapi | `4sapi.com` | 连续 50 天失联预警 | 0 | — | [失联档案](https://jvlangai.com/station/4sapi-com?utm_source=github_cli_readme&utm_campaign=g1030-20) |
 
-## 4. 2026-12 旗舰模型官方美元基准价 & MCP 故障转移开放数据集
+## 4. 2026-12-12 1M 上下文新旗舰官方美元基准价（OpenRouter 实时同步）
 
-| Model | Official In / Out (1M) | Cache Read | Live Relays (2026-12-11) | Live Benchmark |
-| :--- | :--- | :--- | :---: | :--- |
-| **Claude Opus 5.5** | $5.00 / $25.00 | $0.50 | 235 | [jvlangai.com/models/claude-opus-5-5](https://jvlangai.com/models/claude-opus-5-5?utm_source=github_cli_readme&utm_campaign=g1030-29) |
-| **Claude Sonnet 5.5** | $3.00 / $15.00 | $0.30 | 201 | [jvlangai.com/models/claude-sonnet-5-5](https://jvlangai.com/models/claude-sonnet-5-5?utm_source=github_cli_readme&utm_campaign=g1030-29) |
-| **Gemini 4 Argon** | $4.00 / $20.00 | $0.40 | 157 | [jvlangai.com/models/gemini-4-argon](https://jvlangai.com/models/gemini-4-argon?utm_source=github_cli_readme&utm_campaign=g1030-29) |
-| **Gemini 3.8 Flash** | $0.75 / $3.75 (2x Jan 1, 2027) | $0.075 | 209 | [jvlangai.com/models/gemini-3-8-flash](https://jvlangai.com/models/gemini-3-8-flash?utm_source=github_cli_readme&utm_campaign=g1030-29) |
-| **DeepSeek V4 Pro** | $1.32 / $3.96 (50% off-peak) | $0.044 | 189 | [jvlangai.com/models/deepseek-v4-pro](https://jvlangai.com/models/deepseek-v4-pro?utm_source=github_cli_readme&utm_campaign=g1030-29) |
-| **GLM-5.3 (1M)** | $1.40 / $4.40 | $0.26 | 205 | [jvlangai.com/models/glm-5-3](https://jvlangai.com/models/glm-5-3?utm_source=github_cli_readme&utm_campaign=g1030-29) |
+| Model (Release) | Official In / Out (1M) | Context | Live Benchmark |
+| :--- | :--- | :---: | :--- |
+| **GPT-6.2 Astra** (2026-11-17) | $8.00 / $40.00 | 1.05M | [jvlangai.com/models/gpt-6-2-astra](https://jvlangai.com/models/gpt-6-2-astra?utm_source=github_cli_readme&utm_campaign=wave37) |
+| **GPT-6.2 Sol** (2026-11-17) | $2.00 / $10.00 | 1.05M | [jvlangai.com/models/gpt-6-2-sol](https://jvlangai.com/models/gpt-6-2-sol?utm_source=github_cli_readme&utm_campaign=wave37) |
+| **Gemini 4 Neon** (2026-11-18) | $3.00 / $15.00 | 1.05M | [jvlangai.com/models/gemini-4-neon](https://jvlangai.com/models/gemini-4-neon?utm_source=github_cli_readme&utm_campaign=wave37) |
+| **Gemini 4 Hydrogen** (2026-11-12) | $1.50 / $7.50 | 1.05M | [jvlangai.com/models/gemini-4-hydrogen](https://jvlangai.com/models/gemini-4-hydrogen?utm_source=github_cli_readme&utm_campaign=wave37) |
+| **Gemini 4 Carbon / Argon** | $4.00 / $20.00 | 1.05M | [jvlangai.com/models/gemini-4-carbon](https://jvlangai.com/models/gemini-4-carbon?utm_source=github_cli_readme&utm_campaign=wave37) |
+| **Claude Fable 5.2** (2026-11-09) | $8.00 / $40.00 | 1.00M | [jvlangai.com/models/claude-fable-5-2](https://jvlangai.com/models/claude-fable-5-2?utm_source=github_cli_readme&utm_campaign=wave37) |
+| **Claude Opus 5.5** (2026-09-22) | $4.00 / $20.00 | 1.00M | [jvlangai.com/models/claude-opus-5-5](https://jvlangai.com/models/claude-opus-5-5?utm_source=github_cli_readme&utm_campaign=wave37) |
+| **Qwen4 Max** (2026-11-16) | $1.425 / $4.275 | 1.00M | [jvlangai.com/models/qwen4-max](https://jvlangai.com/models/qwen4-max?utm_source=github_cli_readme&utm_campaign=wave37) |
+| **GLM 5.4** (2026-12-02) | $1.40 / $4.40 | 1.05M | [jvlangai.com/models/glm-5-4](https://jvlangai.com/models/glm-5-4?utm_source=github_cli_readme&utm_campaign=wave37) |
+| **MiniMax M4** (2026-12-03) | $0.80 / $3.10 | 1.00M | [jvlangai.com/models/minimax-m4](https://jvlangai.com/models/minimax-m4?utm_source=github_cli_readme&utm_campaign=wave37) |
+| **DeepSeek V4.1 Flash** (2026-10-17) | $0.045 / $0.25 | 1.05M | [jvlangai.com/models/deepseek-v4-1-flash](https://jvlangai.com/models/deepseek-v4-1-flash?utm_source=github_cli_readme&utm_campaign=wave37) |
+
+- **EEA 零上传交互计算器（DE 19% MwSt / FR 20% TVA / EN / ZH）**：[Subscription vs API Breakeven](https://2eu55.github.io/ai-api-relay-monitor/subscription-vs-api-breakeven-2026-en.html) · [1M-Context Cache Simulator](https://2eu55.github.io/ai-api-relay-monitor/1m-context-window-api-pricing-2026-en.html)
 
 ## 5. 开放数据源与开发者工具入口
 
