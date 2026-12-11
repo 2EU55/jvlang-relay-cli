@@ -149,3 +149,9 @@ console.log(health);
 - **Prompt Caching ROI Calculator (EN / DE / FR / IT / ES / SE / CZ / ZH)**: [Interactive EU-9 Calculator](https://2eu55.github.io/ai-api-relay-monitor/prompt-caching-roi-gpt62-claude55-gemini4-2026-en.html) · [Live Cache-Passthrough Audit](https://jvlangai.com/tools/cache-roi-calc?utm_source=github-readme&utm_medium=oss&utm_campaign=g1030-20)
 - **403 / 429 Dual-Active Failover Playbook**: [10s Zero-Error Config Guide](https://2eu55.github.io/ai-api-relay-monitor/api-429-403-failover-gpt62-claude55-gemini4-2026-en.html) · [JSON Dataset](https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-12-prompt-caching-roi-flagships-benchmark.json) · [CSV Failover Matrix](https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-12-coding-agent-failover-429-matrix.csv)
 <!-- WAVE42_BENCHMARK_END -->
+
+### 2026-12-12 Open Datasets & EU-11 Calculators (Wave 43 · incl. DK 25% Moms & FI 25.5% ALV)
+- **Coding Plan vs Pay-As-You-Go API Break-Even (JSON, CC-BY-4.0):** https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-12-coding-plan-vs-api-breakeven-benchmark.json
+- **GPT-6.2 Astra/Sol vs Gemini 4 Four Tiers 1M-Context Matrix (CSV, CC-BY-4.0):** https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-12-gpt62-vs-gemini4-four-tier-matrix.csv
+- **Interactive Break-Even Calculator (EN/DE/FR/IT/ES/DK/FI/ZH):** https://2eu55.github.io/ai-api-relay-monitor/coding-plan-vs-api-breakeven-2026-en.html
+- **Interactive GPT-6.2 vs Gemini 4 Matrix (EN/DE/FR/DK/FI/ZH):** https://2eu55.github.io/ai-api-relay-monitor/gpt62-astra-sol-vs-gemini4-4tier-2026-en.html
