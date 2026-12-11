@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>AI API 中转站存活检测 CLI &amp; MCP Server（775 家实测 46.5% 在线 · 2026-12-11）</title>
+<meta name="description" content="2026-12-11 巨浪 AI 巡检 775 家 AI API 中转站仅 360 家在线（46.5%）、413 家失联预警。提供零依赖 npx CLI 与只读 MCP Server 接入 Claude Code/Cursor 3 秒查活防跑路。">
+<link rel="canonical" href="https://jvlangai.com/alive">
+<link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/jvlang-relay-cli/">
+<link rel="alternate" hreflang="en" href="https://2eu55.github.io/jvlang-relay-cli/en.html">
+<link rel="alternate" hreflang="en-GB" href="https://2eu55.github.io/jvlang-relay-cli/eea-eu.html">
+<meta property="og:title" content="AI API 中转站存活检测 CLI &amp; MCP Server（775 家仅 46.5% 在线）">
+<meta property="og:description" content="零依赖 npx CLI 与只读 MCP Server，支持 Claude Code / Cursor / Windsurf 一键核验 775 家中转站实时存活与跑路预警。">
+<meta property="og:image" content="https://2eu55.github.io/jvlang-relay-cli/discover-1200x630.svg">
+<style>
+:root{--bg:#0b1220;--card:#111c33;--line:#1e293b;--text:#e2e8f0;--muted:#94a3b8;--acc:#38bdf8;--ok:#22c55e;--warn:#f97316}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.68}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;font-size:14px;margin-bottom:20px}
+.nav a{color:var(--acc);text-decoration:none;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:rgba(56,189,248,.07)}
+h1{font-size:clamp(24px,3.6vw,34px);line-height:1.25;margin:8px 0 14px;color:#fff}
+.lead{background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(34,197,94,.09));border:1px solid #334155;border-radius:14px;padding:16px 18px;font-size:16px;margin-bottom:22px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0 24px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;color:#fff;margin-top:4px}
+.kpi.ok b{color:var(--ok)}.kpi.warn b{color:var(--warn)}
+h2{font-size:22px;margin:28px 0 12px;color:#fff;border-left:4px solid var(--acc);padding-left:10px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px;margin:12px 0 20px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{background:#172554;color:#e0f2fe}
+pre{background:#020617;border:1px solid #334155;border-radius:10px;padding:14px;overflow:x-auto;font-size:13px;color:#7dd3fc}
+.steps li{margin:10px 0}.faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+.faq summary{cursor:pointer;font-weight:700;color:#fff}
+.cta{display:inline-block;background:#0284c7;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:10px;margin:10px 10px 10px 0}
+.cta.alt{background:#16a34a}
+.foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.foot a{color:var(--acc)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "jvlang-relay-cli & MCP Server",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "softwareVersion": "2026.12.11",
+      "url": "https://github.com/2EU55/jvlang-relay-cli",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "image": { "@type": "ImageObject", "url": "https://2eu55.github.io/jvlang-relay-cli/discover-1200x630.svg", "width": 1200, "height": 630 }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "如何在终端 3 秒核验 AI API 中转站是否跑路？", "acceptedAnswer": { "@type": "Answer", "text": "执行 npx github:2EU55/jvlang-relay-cli check <域名> 即可直连 jvlangai.com/assets/v2/data/alive.json，核对今日 775 家巡检库中的稳定在线或连续失联状态。" } },
+        { "@type": "Question", "name": "jvlang-relay MCP Server 会上传我的 API Key 吗？", "acceptedAnswer": { "@type": "Answer", "text": "不会。该 MCP Server 严格只读，仅拉取公开存活与报价统计 JSON，不请求也不接触任何用户 API Key。" } },
+        { "@type": "Question", "name": "2026 年 12 月第三方 AI API 中转站的真实存活率是多少？", "acceptedAnswer": { "@type": "Answer", "text": "据巨浪 AI 2026-12-11 自动巡检，775 家监测站点中仅 360 家稳定在线（46.5%），2 家恢复中，413 家已触发连续失联预警。" } },
+        { "@type": "Question", "name": "Claude Code 与 Cursor 如何接入这个只读 MCP？", "acceptedAnswer": { "@type": "Answer", "text": "在 mcpServers 中添加 command: npx 与 args: [-y, github:2EU55/jvlang-relay-cli, mcp]，即可启用 get_relay_summary、list_stable_relays 与 check_relay_domain 三个工具。" } },
+        { "@type": "Question", "name": "担心野生中转站跑路，有哪些更稳妥的保底方案？", "acceptedAnswer": { "@type": "Answer", "text": "建议采用双轨方案：主力走合规模组如阿里云百炼 Coding Plan（jvlangai.com/go/aliyun-coding-plan），备用走巨浪 AI 存活榜筛选的稳定中转站，或直接选用 /gpt-recharge 成品号。" } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="./">简体中文</a>
+    <a href="./en.html">Global English</a>
+    <a href="./eea-eu.html">EEA Europe (EN/DE/FR)</a>
+    <a href="https://github.com/2EU55/jvlang-relay-cli">GitHub 源码</a>
+  </div>
+  <h1>AI API 中转站存活检测 CLI &amp; 只读 MCP Server（2026-12-11 实测）</h1>
+  <div class="lead">
+    <strong>核心结论：</strong>2026-12-11 巨浪 AI 实测巡检 <strong>775 家</strong> AI API 中转站，仅 <strong>360 家稳定在线（存活率 46.5%）</strong>，<strong>413 家触发连续失联预警</strong>。通过零依赖 <code>npx</code> CLI 或只读 MCP Server，可在 Claude Code/Cursor 中 3 秒查活；因每日均有站点失联或暗改汇率，充值前请务必在 <a href="https://jvlangai.com/alive?utm_source=github_pages_cli&utm_campaign=g1030-20" style="color:#38bdf8">jvlangai.com/alive</a> 核验今日在线绿灯。
+  </div>
+  <div class="kpis">
+    <div class="kpi">总监测中转站<b>775 家</b></div>
+    <div class="kpi ok">稳定在线（46.5%）<b>360 家</b></div>
+    <div class="kpi warn">连续失联预警<b>413 家</b></div>
+    <div class="kpi">只读 MCP 工具<b>3 个</b></div>
+  </div>
+  <h2>2026-12-11 头部稳定站与失联预警抽样对比</h2>
+  <table>
+    <thead><tr><th>站点</th><th>域名</th><th>状态</th><th>公开报价数</th><th>覆盖模型</th><th>官方核验</th></tr></thead>
+    <tbody>
+<tr><td>KFC V50 API</td><td><code>kfcv50.link</code></td><td style="color:#22c55e">稳定在线</td><td>7,355</td><td>Claude / GPT / Gemini / DeepSeek</td><td><a href="https://jvlangai.com/go/kfcv50-link" style="color:#38bdf8">直达核价 ↗</a></td></tr>
+<tr><td>数标标API</td><td><code>api.ai-gaochao.cn</code></td><td style="color:#22c55e">稳定在线</td><td>3,998</td><td>Claude / GPT / Gemini / DeepSeek</td><td><a href="https://jvlangai.com/go/api-ai-gaochao-cn" style="color:#38bdf8">直达核价 ↗</a></td></tr>
+<tr><td>Apilio</td><td><code>api.apilio.ai</code></td><td style="color:#22c55e">稳定在线</td><td>3,008</td><td>Claude / GPT / Gemini / DeepSeek</td><td><a href="https://jvlangai.com/go/api-apilio-ai" style="color:#38bdf8">直达核价 ↗</a></td></tr>
+<tr><td>comfly</td><td><code>ai.comfly.org</code></td><td style="color:#22c55e">稳定在线</td><td>2,962</td><td>Claude / GPT / Gemini / DeepSeek</td><td><a href="https://jvlangai.com/go/ai-comfly-org" style="color:#38bdf8">直达核价 ↗</a></td></tr>
+<tr><td>芯算AI</td><td><code>xinsuanai.com</code></td><td style="color:#22c55e">稳定在线</td><td>2,521</td><td>Claude / GPT / Gemini / DeepSeek</td><td><a href="https://jvlangai.com/go/xinsuanai-com" style="color:#38bdf8">直达核价 ↗</a></td></tr>
+<tr><td>OneXModel</td><td><code>1xm.ai</code></td><td style="color:#f97316">连续 50 天失联预警</td><td>0</td><td>—</td><td><a href="https://jvlangai.com/station/1xm-ai?utm_source=github_pages_cli&utm_campaign=g1030-20" style="color:#f97316">查看失联记录</a></td></tr>
+<tr><td>4sapi</td><td><code>4sapi.com</code></td><td style="color:#f97316">连续 50 天失联预警</td><td>0</td><td>—</td><td><a href="https://jvlangai.com/station/4sapi-com?utm_source=github_pages_cli&utm_campaign=g1030-20" style="color:#f97316">查看失联记录</a></td></tr>
+</tbody>
+  </table>
+  <h2>4 步接入终端 CLI 与 Claude Code / Cursor MCP</h2>
+  <ol class="steps">
+    <li><strong>终端 3 秒查今日存活总览：</strong>无需全局安装，直接运行 <code>npx github:2EU55/jvlang-relay-cli summary</code> 获取当日在线数与失联预警总数。</li>
+    <li><strong>按模型筛选稳定低价站：</strong>运行 <code>npx github:2EU55/jvlang-relay-cli list --model claude --limit 10</code> 列出稳定支持 Claude 的高报价站与直达短链。</li>
+    <li><strong>充值前一键查域名防跑路：</strong>运行 <code>npx github:2EU55/jvlang-relay-cli check 域名</code>，确认目标站未落入 413 家连续失联名单。</li>
+    <li><strong>接入 IDE 只读 MCP Server：</strong>在 Claude Desktop / Cursor / Windsurf 的 MCP 配置中加入下方片段，让 Agent 自动核验线路健康度。</li>
+  </ol>
+  <pre>{
+  "mcpServers": {
+    "jvlang-relay": {
+      "command": "npx",
+      "args": ["-y", "github:2EU55/jvlang-relay-cli", "mcp"]
+    }
+  }
+}</pre>
+  <h2>常见问题（FAQ）</h2>
+  <div class="faq">
+    <details open><summary>1. 如何在终端 3 秒核验 AI API 中转站是否跑路？</summary><p>执行 <code>npx github:2EU55/jvlang-relay-cli check &lt;域名&gt;</code>，工具直接读取 <code>jvlangai.com/assets/v2/data/alive.json</code> 返回稳定在线、恢复中或连续失联预警状态。</p></details>
+    <details><summary>2. MCP Server 会上传或接触我的 API Key 吗？</summary><p>绝不会。本工具为 100% 开源零依赖只读工具，不需要填写任何 API Key，也不包含任何营销注入指令。</p></details>
+    <details><summary>3. 为什么 775 家中转站只有 46.5% 在线？</summary><p>大量个人 New-API/One-API 站点在号池封控或域名到期后停服，413 家已触发连续 3~50 天失联预警，因此单次充值切忌超过 7 天用量。</p></details>
+    <details><summary>4. 与 12 月 Anthropic Claude Duet 排除中国/欧盟及 Gemini 4 涨价有何关系？</summary><p>2026-12-10 Claude Duet 上线但排除中国大陆与 EEA，且 12/15 Gemini 4 Argon 退场涨价，导致开发者集中转向中转站与云大厂 Coding Plan，线路核验需求激增。</p></details>
+    <details><summary>5. 想要更稳的保底方案怎么选？</summary><p>推荐采用双轨配置：合规保底选 <a href="https://jvlangai.com/go/aliyun-coding-plan" style="color:#38bdf8">阿里云百炼 Coding Plan</a>，按量低价选 <a href="https://jvlangai.com/best/claude-api?utm_source=github_pages_cli&utm_campaign=g1030-20" style="color:#38bdf8">稳定 Claude 专区</a>，免折腾选 <a href="https://jvlangai.com/gpt-recharge?utm_source=github_pages_cli&utm_campaign=g1030-20" style="color:#38bdf8">成品号/代充</a>。</p></details>
+  </div>
+  <p>
+    <a class="cta" href="https://jvlangai.com/alive?utm_source=github_pages_cli&utm_campaign=g1030-20">核验今日 775 家实时在线绿灯 ↗</a>
+    <a class="cta alt" href="https://jvlangai.com/go/aliyun-coding-plan">查看合规阿里云百炼 Coding Plan ↗</a>
+  </p>
+  <div class="foot">
+<strong>Jvlang AI Open Data &amp; Parasite Matrix (2026-12-11):</strong>
+<a href="https://2eu55.github.io/ai-api-relay-monitor/">Uptime Monitor</a> ·
+<a href="https://2eu55.github.io/claude-code-codex-api-relay-guide/">Client Troubleshoot</a> ·
+<a href="https://2eu55.github.io/llm-api-pricing-vs-coding-plan/">Relay vs Coding Plan</a> ·
+<a href="https://2eu55.github.io/claude-code-anti-nerf-and-relay-audit/">Anti-Nerf &amp; 5h Limits</a> ·
+<a href="https://jvlangai.com/alive?utm_source=github_pages_cli&utm_campaign=g1030-20">Live Board (jvlangai.com/alive)</a> ·
+<a href="https://jvlangai.com/feed.xml">RSS 2.0</a>
+</div>
+</div>
+</body>
+</html>

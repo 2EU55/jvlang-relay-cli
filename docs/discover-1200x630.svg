@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="48" y="44" width="320" height="38" rx="19" fill="#1d4ed8"/>
+  <text x="208" y="69" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">JVLANG AI · 2026-12-11 LIVE</text>
+  <text x="48" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="800" fill="#f8fafc">AI API Relay CLI &amp; MCP Server</text>
+  <text x="48" y="205" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#93c5fd">775 Monitored · 360 Online (46.5%) · 413 Outage Alerts</text>
+  <rect x="48" y="255" width="340" height="165" rx="16" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="74" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#94a3b8">Daily Survival Rate</text>
+  <text x="74" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="800" fill="#22c55e">46.5%</text>
+  <text x="74" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#cbd5e1">360 Stable / 775 Monitored</text>
+  <rect x="424" y="255" width="340" height="165" rx="16" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="450" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#94a3b8">Outage / Scam Warnings</text>
+  <text x="450" y="372" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="800" fill="#f97316">413</text>
+  <text x="450" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#cbd5e1">Consecutive Unreachable Sites</text>
+  <rect x="800" y="255" width="352" height="165" rx="16" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <text x="826" y="305" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#94a3b8">Zero-Dependency Setup</text>
+  <text x="826" y="362" font-family="Consolas, monospace" font-size="22" font-weight="700" fill="#38bdf8">npx github:2EU55/</text>
+  <text x="826" y="395" font-family="Consolas, monospace" font-size="22" font-weight="700" fill="#38bdf8">jvlang-relay-cli</text>
+  <rect x="48" y="465" width="1104" height="112" rx="14" fill="#1e293b" stroke="#475569" stroke-width="1.5"/>
+  <text x="76" y="512" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#f8fafc">Verify Live Green Status Before Recharging: https://jvlangai.com/alive</text>
+  <text x="76" y="550" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#94a3b8">Claude Code · Codex CLI · Cursor · Windsurf · Compliant Cloud Coding Plan (/go/aliyun-coding-plan)</text>
+</svg>

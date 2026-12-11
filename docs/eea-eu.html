@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>EEA / EU LLM API Relay Audit CLI &amp; MCP (DE/FR/EN · GDPR &amp; Claude Duet Exclusion · 2026-12-11)</title>
+<meta name="description" content="EEA/EU Developer Audit (2026-12-11): After Anthropic excluded EEA/UK/CH from Claude Duet, 360 of 775 LLM relays (46.5%) stay online. Check GDPR-safe alternatives via zero-dependency CLI &amp; MCP.">
+<link rel="canonical" href="https://jvlangai.com/alive">
+<link rel="alternate" hreflang="zh-CN" href="https://2eu55.github.io/jvlang-relay-cli/">
+<link rel="alternate" hreflang="en" href="https://2eu55.github.io/jvlang-relay-cli/en.html">
+<link rel="alternate" hreflang="en-GB" href="https://2eu55.github.io/jvlang-relay-cli/eea-eu.html">
+<meta property="og:title" content="EEA/EU LLM API Relay CLI &amp; MCP Server (GDPR · EUR · 775 Audited)">
+<meta property="og:image" content="https://2eu55.github.io/jvlang-relay-cli/discover-1200x630.svg">
+<style>
+:root{--bg:#0b1220;--card:#111c33;--line:#1e293b;--text:#e2e8f0;--muted:#94a3b8;--acc:#38bdf8;--ok:#22c55e;--warn:#f97316}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.68}
+.wrap{max-width:980px;margin:0 auto;padding:28px 18px 64px}
+.nav{display:flex;flex-wrap:wrap;gap:10px;font-size:14px;margin-bottom:20px}
+.nav a{color:var(--acc);text-decoration:none;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:rgba(56,189,248,.07)}
+h1{font-size:clamp(24px,3.6vw,34px);line-height:1.25;margin:8px 0 14px;color:#fff}
+.lead{background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(34,197,94,.09));border:1px solid #334155;border-radius:14px;padding:16px 18px;font-size:16px;margin-bottom:22px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:18px 0 24px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.kpi b{display:block;font-size:28px;color:#fff;margin-top:4px}
+.kpi.ok b{color:var(--ok)}.kpi.warn b{color:var(--warn)}
+h2{font-size:22px;margin:28px 0 12px;color:#fff;border-left:4px solid var(--acc);padding-left:10px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px;margin:12px 0 20px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+th{background:#172554;color:#e0f2fe}
+pre{background:#020617;border:1px solid #334155;border-radius:10px;padding:14px;overflow:x-auto;font-size:13px;color:#7dd3fc}
+.steps li{margin:10px 0}.faq details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+.faq summary{cursor:pointer;font-weight:700;color:#fff}
+.cta{display:inline-block;background:#0284c7;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:10px;margin:10px 10px 10px 0}
+.cta.alt{background:#16a34a}
+.foot{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.foot a{color:var(--acc)}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "name": "EEA / EU LLM API Relay Survival & GDPR Fallback Benchmark (2026-12-11)",
+      "description": "Daily automated survival telemetry across 775 LLM API relay providers (360 online / 46.5%, 413 outage warnings) for European developers affected by Claude Duet EEA exclusion and Gemini 4 price hikes.",
+      "url": "https://jvlangai.com/alive",
+      "dateModified": "2026-12-11",
+      "inLanguage": ["en-GB", "de", "fr"],
+      "license": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Why do EU/EEA developers need an API relay audit CLI after Dec 10, 2026?", "acceptedAnswer": { "@type": "Answer", "text": "Anthropic's Dec 10 Claude Duet rollout excluded EEA, UK, and Switzerland, pushing European developers toward direct APIs and relays where only 46.5% (360/775) remain stably online." } },
+        { "@type": "Question", "name": "Wie prüfen Entwickler im DACH-Raum (DE/AT/CH) API-Relays DSGVO-konform?", "acceptedAnswer": { "@type": "Answer", "text": "Mit npx github:2EU55/jvlang-relay-cli check <domain> lassen sich 775 Anbieter ohne API-Key-Übermittlung prüfen; für DSGVO-Workloads bleiben AWS Bedrock Frankfurt (eu-central-1) und Vertex AI europe-west3 die Hauptwahl." } },
+        { "@type": "Question", "name": "Comment les développeurs français vérifient-ils la fiabilité d'un relais API LLM ?", "acceptedAnswer": { "@type": "Answer", "text": "Exécutez npx github:2EU55/jvlang-relay-cli summary ou connectez le serveur MCP en lecture seule dans Cursor/Claude Code pour consulter les 360 relais actifs sur 775." } },
+        { "@type": "Question", "name": "Are prices impacted by EUR/USD and Dec 15 Gemini 4 Argon deprecation?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Gemini 4 Argon routes to higher-priced Carbon ($4/$20 per 1M tokens, ~€3.70/€18.50) on Dec 15, making automated live price and uptime verification essential." } },
+        { "@type": "Question", "name": "Where is the live daily audit hosted?", "acceptedAnswer": { "@type": "Answer", "text": "Always check the live green indicator at https://jvlangai.com/alive before funding any API balance." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="./">简体中文</a>
+    <a href="./en.html">Global English</a>
+    <a href="./eea-eu.html">EEA Europe (EN/DE/FR)</a>
+    <a href="https://github.com/2EU55/jvlang-relay-cli">GitHub Repo</a>
+  </div>
+  <h1>EEA / EU LLM API Relay CLI &amp; MCP Server (EN · DE · FR · 2026-12-11)</h1>
+  <div class="lead">
+    <strong>EEA Summary (EN/DE/FR):</strong> Following Anthropic's Dec 10 Claude Duet exclusion of EEA/UK/Switzerland and the Dec 15 Gemini 4 Argon retirement, our 2026-12-11 audit of <strong>775 AI API relays</strong> shows only <strong>360 online (46.5%)</strong> and <strong>413 outage alerts</strong>. Verify live uptime in 3 seconds via zero-dependency CLI/MCP and confirm green status at <a href="https://jvlangai.com/alive?utm_source=github_pages_cli_eea&utm_campaign=g1030-20" style="color:#38bdf8">jvlangai.com/alive</a> before paying in EUR/USD.
+  </div>
+  <h2>🇩🇪 Deutsch (DACH · DSGVO &amp; EUR-Kostencheck)</h2>
+  <p>Nach dem Ausschluss von EWR, UK und Schweiz beim Claude-Duet-Start am 10. Dezember sowie dem Ende von Gemini 4 Argon am 15. Dezember (Preisanstieg auf ~$4/$20 bzw. ca. 3,70 €/18,50 € je 1M Tokens) weichen viele Teams auf API-Relays aus. Unsere Tagesprüfung (775 Anbieter, nur 360 aktiv = 46,5 %, 413 Ausfallwarnungen) schützt vor Totalverlust: <code>npx github:2EU55/jvlang-relay-cli check &lt;domain&gt;</code> — vollständig lokal, ohne API-Key-Weitergabe.</p>
+  <h2>🇫🇷 Français (UE · RGPD &amp; Alternatives Claude/Gemini)</h2>
+  <p>Suite à l'exclusion de l'EEE, du Royaume-Uni et de la Suisse lors du lancement de Claude Duet (10 déc.) et à la hausse Gemini 4 (15 déc.), notre audit du 11/12/2026 sur 775 relais API LLM montre seulement 360 services stables (46,5 %) et 413 alertes de panne. Le serveur MCP en lecture seule <code>jvlang-relay-cli</code> permet à Cursor et Claude Code de vérifier l'état temps réel sans transmettre aucune clé API.</p>
+  <h2>EEA vs Relay Risk &amp; Latency Reference (2026-12-11)</h2>
+  <table>
+    <thead><tr><th>Option</th><th>EEA Availability</th><th>EUR Est. Cost / 1M (Sonnet/Gemini)</th><th>GDPR / Data Residency</th><th>Live Verification</th></tr></thead>
+    <tbody>
+      <tr><td>AWS Bedrock (<code>eu-central-1</code> Frankfurt)</td><td>Full EEA</td><td>~€2.80 / €13.90</td><td>EU Data Processing Addendum</td><td>Official AWS</td></tr>
+      <tr><td>Google Vertex AI (<code>europe-west3</code>)</td><td>Full EEA</td><td>Argon→Carbon ~€3.70 / €18.50 (Dec 15)</td><td>EU Data Residency</td><td>Official GCP</td></tr>
+      <tr><td>Verified Stable API Relays (360 / 775)</td><td>Global</td><td>Up to 40–70% lower (varies daily)</td><td>Use for non-PII dev/testing only</td><td><a href="https://jvlangai.com/alive?utm_source=github_pages_cli_eea&utm_campaign=g1030-20" style="color:#38bdf8">jvlangai.com/alive ↗</a></td></tr>
+      <tr><td>Unverified / Outage Relays (413 / 775)</td><td>High Scam Risk</td><td>Balance loss risk</td><td>Avoid</td><td><a href="https://jvlangai.com/alive?utm_source=github_pages_cli_eea&utm_campaign=g1030-20" style="color:#f97316">Check Warning List</a></td></tr>
+    </tbody>
+  </table>
+  <pre>npx github:2EU55/jvlang-relay-cli summary
+npx github:2EU55/jvlang-relay-cli list --model claude --limit 10</pre>
+  <p>
+    <a class="cta" href="https://jvlangai.com/alive?utm_source=github_pages_cli_eea&utm_campaign=g1030-20">Check Live 775-Relay Board ↗</a>
+    <a class="cta alt" href="https://jvlangai.com/best/claude-api?utm_source=github_pages_cli_eea&utm_campaign=g1030-20">Stable Claude API Ranking ↗</a>
+  </p>
+  <div class="foot">
+<strong>Jvlang AI Open Data &amp; Parasite Matrix (2026-12-11):</strong>
+<a href="https://2eu55.github.io/ai-api-relay-monitor/">Uptime Monitor</a> ·
+<a href="https://2eu55.github.io/claude-code-codex-api-relay-guide/">Client Troubleshoot</a> ·
+<a href="https://2eu55.github.io/llm-api-pricing-vs-coding-plan/">Relay vs Coding Plan</a> ·
+<a href="https://2eu55.github.io/claude-code-anti-nerf-and-relay-audit/">Anti-Nerf &amp; 5h Limits</a> ·
+<a href="https://jvlangai.com/alive?utm_source=github_pages_cli&utm_campaign=g1030-20">Live Board (jvlangai.com/alive)</a> ·
+<a href="https://jvlangai.com/feed.xml">RSS 2.0</a>
+</div>
+</div>
+</body>
+</html>
