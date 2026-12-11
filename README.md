@@ -76,7 +76,8 @@ npx github:2EU55/jvlang-relay-cli check 1xm.ai
 
 | Model (Release) | Official In / Out (1M) | Context | Live Benchmark |
 | :--- | :--- | :---: | :--- |
-| **GPT-6.2 Astra** (2026-11-17) | $8.00 / $40.00 | 1.05M | [jvlangai.com/models/gpt-6-2-astra](https://jvlangai.com/models/gpt-6-2-astra?utm_source=github_cli_readme&utm_campaign=wave37) |
+| **GPT-6.3 Astra** (2026-12-11 NEW) | $8.00 / $40.00 | 1.05M | [GPT-6.3 vs 2026-12 Flagships (EEA/EN/ZH)](https://2eu55.github.io/ai-api-relay-monitor/gpt-6-3-astra-vs-gpt-6-2-claude-5-5-pricing-2026-en.html) |
+| **GPT-6.2 Astra** (2026-11-17) | $8.00 / $40.00 | 1.05M | [jvlangai.com/models/gpt-6-2-astra](https://jvlangai.com/models/gpt-6-2-astra?utm_source=github_cli_readme&utm_campaign=wave40) |
 | **GPT-6.2 Sol** (2026-11-17) | $2.00 / $10.00 | 1.05M | [jvlangai.com/models/gpt-6-2-sol](https://jvlangai.com/models/gpt-6-2-sol?utm_source=github_cli_readme&utm_campaign=wave37) |
 | **Gemini 4 Neon** (2026-11-18) | $3.00 / $15.00 | 1.05M | [jvlangai.com/models/gemini-4-neon](https://jvlangai.com/models/gemini-4-neon?utm_source=github_cli_readme&utm_campaign=wave37) |
 | **Gemini 4 Hydrogen** (2026-11-12) | $1.50 / $7.50 | 1.05M | [jvlangai.com/models/gemini-4-hydrogen](https://jvlangai.com/models/gemini-4-hydrogen?utm_source=github_cli_readme&utm_campaign=wave37) |
@@ -88,7 +89,7 @@ npx github:2EU55/jvlang-relay-cli check 1xm.ai
 | **MiniMax M4** (2026-12-03) | $0.80 / $3.10 | 1.00M | [jvlangai.com/models/minimax-m4](https://jvlangai.com/models/minimax-m4?utm_source=github_cli_readme&utm_campaign=wave37) |
 | **DeepSeek V4.1 Flash** (2026-10-17) | $0.045 / $0.25 | 1.05M | [jvlangai.com/models/deepseek-v4-1-flash](https://jvlangai.com/models/deepseek-v4-1-flash?utm_source=github_cli_readme&utm_campaign=wave37) |
 
-- **EEA 零上传交互计算器（DE 19% MwSt / FR 20% TVA / EN / ZH）**：[IDE BYOK Cost & Config](https://2eu55.github.io/ai-api-relay-monitor/ide-byok-flagship-cost-2026-en.html) · [Reasoning & Batch 50% Simulator](https://2eu55.github.io/ai-api-relay-monitor/reasoning-batch-api-cost-2026-en.html) · [Subscription vs API Breakeven](https://2eu55.github.io/ai-api-relay-monitor/subscription-vs-api-breakeven-2026-en.html) · [1M-Context Cache Simulator](https://2eu55.github.io/ai-api-relay-monitor/1m-context-window-api-pricing-2026-en.html)
+- **EEA 零上传交互计算器（DE 19% MwSt / FR 20% TVA / EN / ZH）**：[GPT-6.3 Astra Pricing](https://2eu55.github.io/ai-api-relay-monitor/gpt-6-3-astra-vs-gpt-6-2-claude-5-5-pricing-2026-en.html) · [Dec 15 Argon / GPT-5 Migration](https://2eu55.github.io/ai-api-relay-monitor/dec15-gemini4-argon-openai-gpt5-migration-2026-en.html) · [IDE BYOK Cost & Config](https://2eu55.github.io/ai-api-relay-monitor/ide-byok-flagship-cost-2026-en.html) · [Reasoning & Batch 50% Simulator](https://2eu55.github.io/ai-api-relay-monitor/reasoning-batch-api-cost-2026-en.html) · [Subscription vs API Breakeven](https://2eu55.github.io/ai-api-relay-monitor/subscription-vs-api-breakeven-2026-en.html) · [1M-Context Cache Simulator](https://2eu55.github.io/ai-api-relay-monitor/1m-context-window-api-pricing-2026-en.html)
 
 ## 5. 开放数据源与开发者工具入口
 
