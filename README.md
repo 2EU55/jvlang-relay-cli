@@ -131,7 +131,8 @@ console.log(health);
 
 ## 2026-12-12 Live Flagship & Zero-Fee Audit Update
 
-- **Synced 317 Models Official USD Baselines (2026-12-12)**: GPT-6.2 Astra ($8/$40), GPT-6.2 Sol ($2/$10), Gemini 4 Hydrogen ($1.5/$7.5), Gemini 4 Neon ($3/$15), Gemini 4 Carbon/Argon ($4/$20), Claude Fable/Mythos 5.2 ($8/$40), Claude Opus 5.5 ($4/$20), Claude Sonnet 5.5 ($2/$10), Qwen4 Max ($1.425/$4.275), GLM 5.4 ($1.4/$4.4), MiniMax M4 ($0.8/$3.1), Kimi K3.1 Pro ($0.253/$8.1), DeepSeek V4.1 Flash ($0.05/$0.48).
+- **Synced 317 Models Official USD Baselines (2026-12-12)**: Nano Banana 3 ($1.5/$7.5), Qwen4 35B A3B ($0.024/$0.144), Amazon Ergo 1.0 ($1/$3), Step 5 ($1/$2.7), GPT-6.2 Astra ($8/$40), GPT-6.2 Sol ($2/$10), Gemini 4 Hydrogen ($1.5/$7.5), Gemini 4 Neon ($3/$15), Gemini 4 Carbon/Argon ($4/$20), Claude Fable/Mythos 5.2 ($8/$40), Claude Opus 5.5 ($4/$20), Claude Sonnet 5.5 ($2/$10), Qwen4 Max ($1.425/$4.275), GLM 5.4 ($1.4/$4.4), MiniMax M4 ($0.8/$3.1), Kimi K3.1 Pro ($0.253/$8.1), DeepSeek V4.1 Flash ($0.05/$0.48).
+- **Dec 2026 New Releases & Gemini 4 / GPT-6.2 / Claude 5.5 Failover Calculators (DE 19% MwSt / FR 20% TVA)**: https://2eu55.github.io/ai-api-relay-monitor/dec2026-new-releases-price-calc-en.html · https://2eu55.github.io/ai-api-relay-monitor/gemini4-gpt62-claude55-router-calc-en.html
 - **Zero-Upload IDE BYOK & Reasoning/Batch Simulators (DE 19% MwSt / FR 20% TVA)**: https://2eu55.github.io/ai-api-relay-monitor/ide-byok-flagship-cost-2026-en.html · https://2eu55.github.io/ai-api-relay-monitor/reasoning-batch-api-cost-2026-en.html
 - **Zero-Upload Local ccusage JSON Auditor (GDPR/DSGVO)**: https://2eu55.github.io/ai-api-relay-monitor/ccusage-claude-5h-limit-audit-2026-en.html
 - **OpenRouter 5.5% Credit Fee vs 0%-Fee Routing Benchmark**: https://2eu55.github.io/ai-api-relay-monitor/openrouter-55-fee-alternatives-2026-en.html
