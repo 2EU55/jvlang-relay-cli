@@ -122,3 +122,8 @@ console.log(health);
 - **EU/EEA Friendly**: Includes built-in VAT calculation (`19% DE MwSt` / `20% FR TVA`) and L1–L3 relay spoofing audit checklists for European teams running Dify, n8n, Cursor, or OpenCode.
 - **New Dec 2026 Flagship Coverage**: Tracks live official vs relay rates for `GPT-6.2 Astra/Sol`, `Gemini 4 (Hydrogen/Neon/Carbon/Argon)`, `Claude Fable 5.2`, `Claude Opus/Sonnet 5.5`, and `GLM 5.4`.
 
+## 2026-12-12 Live Flagship & Zero-Fee Audit Update
+
+- **Synced 317 Models Official USD Baselines (2026-12-12)**: GPT-6.2 Astra (/), GPT-6.2 Sol (/), Gemini 4 Hydrogen (.5/.5), Gemini 4 Neon (/), Gemini 4 Carbon/Argon (/), Claude Opus 5.5 (/), Claude Sonnet 5.5 (/), Qwen4 Max (.425/.275), GLM 5.4 (.4/.4), MiniMax M4 (.8/.1).
+- **Zero-Upload Local ccusage JSON Auditor (GDPR/DSGVO)**: https://2eu55.github.io/ai-api-relay-monitor/ccusage-claude-5h-limit-audit-2026-en.html
+- **OpenRouter 5.5% Credit Fee vs 0%-Fee Routing Benchmark**: https://2eu55.github.io/ai-api-relay-monitor/openrouter-55-fee-alternatives-2026-en.html
