@@ -4,7 +4,8 @@
   "license": "MIT",
   "exports": {
     ".": "./bin/cli.mjs",
-    "./mcp": "./bin/mcp.mjs"
+    "./mcp": "./bin/mcp.mjs",
+    "./api": "./lib/client.mjs"
   },
   "publish": {
     "include": [
@@ -12,7 +13,8 @@
       "LICENSE",
       "server.json",
       "bin/cli.mjs",
-      "bin/mcp.mjs"
+      "bin/mcp.mjs",
+      "lib/client.mjs"
     ]
   }
 }

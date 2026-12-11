@@ -89,3 +89,28 @@ npx github:2EU55/jvlang-relay-cli check 1xm.ai
 - **零上传配置生成器（Cline / Codex / Claude Code）**：[https://jvlangai.com/tools/config-generator](https://jvlangai.com/tools/config-generator?utm_source=github_cli_readme&utm_campaign=g1030-29)
 - **开放脱敏 Failover JSON 与 16 旗舰 CSV**：[Failover JSON](https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-mcp-cline-failover-template.json) · [16-Model CSV](https://2eu55.github.io/ai-api-relay-monitor/data/2026-12-flagship-official-vs-relay-summary.csv)
 - **全站 RSS 2.0 订阅**：[https://jvlangai.com/feed.xml](https://jvlangai.com/feed.xml)
+
+
+## Programmatic Read-Only API (Node.js / Deno / JSR)
+
+Zero dependencies, zero telemetry, never touches your local API keys:
+
+```js
+import { calculateEffectiveRelayRatio, checkPublicHealth } from './lib/client.mjs';
+
+// Audit "1 RMB = $1" relay with a hidden 3.0x group ratio + 19% EU VAT
+const ratio = calculateEffectiveRelayRatio({
+  rechargeRateRmb: 1.0,
+  groupMultiplier: 3.0,
+  fxUsdRmb: 7.2,
+  vatPercent: 19
+});
+console.log(ratio); // { effectiveMultiplier: 0.4167, effectiveMultiplierWithTax: 0.4958, isOverpriced: false }
+
+const health = await checkPublicHealth();
+console.log(health);
+```
+
+- JSR manifest: `jsr.json` (`@jvlang/relay-cli`, MIT)
+- Official MCP Registry schema: `server.json` (`2025-12-11`)
+- Live 775-relay uptime board: https://jvlangai.com/alive
