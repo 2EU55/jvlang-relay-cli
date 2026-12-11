@@ -1,0 +1,11 @@
+{
+  "name": "jvlang-relay-uptime",
+  "version": "1.2.0",
+  "description": "Read-only LLM API relay uptime monitor (776 relays probed daily) and 317-model official USD pricing benchmark via stateless Streamable HTTP MCP.",
+  "mcpServers": {
+    "jvlang-relay-monitor": {
+      "httpUrl": "https://jvlangai.com/mcp",
+      "description": "Read-only public uptime and official USD pricing benchmark for LLM API relays (no authentication, zero telemetry)."
+    }
+  }
+}
