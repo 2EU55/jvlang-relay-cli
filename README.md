@@ -7,6 +7,25 @@
 - Global English: [https://2eu55.github.io/jvlang-relay-cli/en.html](https://2eu55.github.io/jvlang-relay-cli/en.html)
 - EEA Europe (EN/DE/FR · GDPR & EUR): [https://2eu55.github.io/jvlang-relay-cli/eea-eu.html](https://2eu55.github.io/jvlang-relay-cli/eea-eu.html)
 
+## 🚀 Zero-Install Remote Streamable HTTP MCP (Live 2026-12-11)
+
+No `npx` or local install required. Connect Cursor, Claude Code, Windsurf, or Cline directly to our stateless read-only endpoint:
+
+- **Endpoint**: `https://jvlangai.com/mcp` (JSON-RPC 2.0 Streamable HTTP, `authentication: none`, `readOnlyHint: true`)
+- **Discovery Manifest**: `https://jvlangai.com/.well-known/mcp/server.json`
+- **Dedicated Guide & EEA Mirror**: https://2eu55.github.io/remote-mcp-llm-relay-uptime/
+
+```json
+{
+  "mcpServers": {
+    "jvlang-relay-monitor": {
+      "type": "streamable-http",
+      "url": "https://jvlangai.com/mcp"
+    }
+  }
+}
+```
+
 ## 1. 零安装 3 秒终端查活（CLI）
 
 ```bash
