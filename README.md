@@ -161,3 +161,8 @@ console.log(health);
 ### 2026-12-12 Wave 46 Benchmark Sync
 - Live corpus: **776 monitored relays (361 online / 46.5%)** via read-only remote MCP `https://jvlangai.com/mcp`.
 - Added **Gemini 4 Argon Dec 15 (72h) sunset migration** (`Carbon $4/$20` vs `Hydrogen $1.5/$7.5`), **GPT-6.3 Astra ($8/$40, 1.05M ctx)** pricing, and **Thinking Signature / 10% vs 30% Prompt Cache** anti-nerf audit references ([Open Datasets & 8-Locale Calculators](https://2eu55.github.io/ai-api-relay-monitor/gemini4-argon-72h-sunset-migration-2026-en.html)).
+
+## 2026-12-12 Live Update (776 Relays Audited · 356 Online 45.9%)
+- **Enterprise 6% VAT Invoice Compliance**: [Enterprise Claude/GPT API 6% Invoice Guide](https://jvlangai.com/guides/enterprise-claude-api-invoice-compliance-2026?utm_source=github_repo&utm_campaign=tutorial-share)
+- **15 New 2026-12 Flagships (GPT-6.3 Astra / Gemini 4 / MiniMax M4 / GLM 5.4)**: [Live Price Matrix](https://jvlangai.com/guides/gpt-6-2-vs-gemini-4-api-price-comparison?utm_source=github_repo&utm_campaign=g1030-20) · [GPT-6.3 Astra Quotes](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_repo&utm_campaign=g1030-20)
+- **Zero-Install Remote MCP**: https://jvlangai.com/mcp · Live Uptime: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_repo&utm_campaign=g1030-20)
