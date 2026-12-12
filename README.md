@@ -175,3 +175,10 @@ console.log(health);
 - **Open Dataset (CC-BY-4.0)**: [flagship-18-models-2026-12-12.json](https://2eu55.github.io/ai-api-relay-monitor/data/flagship-18-models-2026-12-12.json) · [CSV](https://2eu55.github.io/ai-api-relay-monitor/data/flagship-18-models-2026-12-12.csv)
 - **Live Verification**: [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_cli_w48&utm_campaign=g1030-20) · [Zero-Upload Config Generator](https://jvlangai.com/tools/config-generator?utm_source=github_cli_w48&utm_campaign=g1030-20)
 <!-- WAVE48_SNAPSHOT_END -->
+
+<!-- JVLANG-LIVE-SYNC-START -->
+> **2026-12-12 Live Benchmark Sync (776 Relays · 356 Online / 45.9%)**:
+> - 🔥 **Gemini 3.8 Flash 20-Day Price Hike & Claude 403 Decouple**: https://jvlangai.com/guides/gemini-3-8-flash-price-hike-claude-403-decouple
+> - 🔍 **Zero-Upload Relay FX & Multiplier Auditor (1 RMB = 1 USD Trap)**: https://jvlangai.com/tools/relay-rate-auditor
+> - 📊 **GPT-6.3 Astra (/) & 18 Flagships Live Quotes**: https://jvlangai.com/models/gpt-6-3-astra | **Remote MCP**: https://jvlangai.com/mcp
+<!-- JVLANG-LIVE-SYNC-END -->
