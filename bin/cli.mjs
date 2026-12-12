@@ -1,22 +1,24 @@
 #!/usr/bin/env node
 const ALIVE_URL = 'https://jvlangai.com/assets/v2/data/alive.json';
 const BASE_URL = 'https://jvlangai.com';
+const VERSION = '2026.12.12';
+const BOUNDARY_NOTE = 'Website reachability or public quote sync does not guarantee API call success, billing parity, or fund safety; a single outage does not confirm an exit scam.';
 
 async function fetchAlive() {
-  const res = await fetch(ALIVE_URL, { headers: { 'User-Agent': 'jvlang-relay-cli/2026.12.11' } });
+  const res = await fetch(ALIVE_URL, { headers: { 'User-Agent': `jvlang-relay-cli/${VERSION}` } });
   if (!res.ok) throw new Error('HTTP ' + res.status + ' fetching ' + ALIVE_URL);
   return res.json();
 }
 
 function printHelp() {
-  console.log(`jvlang-relay-cli v2026.12.11 - Daily AI API Relay Uptime & Outage Checker
+  console.log(`jvlang-relay-cli v${VERSION} - Daily AI API Relay Uptime & Outage Checker
 Data source: https://jvlangai.com/alive
 
 Usage:
-  jvlang-relay summary
-  jvlang-relay list [--model claude|gpt|gemini|deepseek] [--limit 10]
-  jvlang-relay check <domain-or-name>
-  jvlang-relay mcp
+  jvlang-relay-cli summary
+  jvlang-relay-cli list [--model claude|gpt|gemini|deepseek] [--limit 10]
+  jvlang-relay-cli check <domain-or-name>
+  jvlang-relay-cli mcp
 `);
 }
 
@@ -33,9 +35,10 @@ async function main() {
   }
   const data = await fetchAlive();
   const stable = data.s || [];
-  const recovering = data.r || [];
+  const recentIssue = data.r || [];
   const warning = data.w || [];
-  const total = stable.length + recovering.length + warning.length;
+  const insufficient = data.u || [];
+  const total = stable.length + recentIssue.length + warning.length + insufficient.length;
 
   if (cmd === 'summary') {
     const rate = total ? ((stable.length / total) * 100).toFixed(1) : '0.0';
@@ -44,8 +47,10 @@ async function main() {
       totalMonitored: total,
       stableOnline: stable.length,
       survivalRatePct: Number(rate),
-      recovering: recovering.length,
+      recentIssue: recentIssue.length,
       consecutiveOutageWarning: warning.length,
+      insufficientEvidence: insufficient.length,
+      boundaryNote: BOUNDARY_NOTE,
       verifyLiveUrl: BASE_URL + '/alive?utm_source=cli_summary&utm_campaign=g1030-20'
     }, null, 2));
     return;
@@ -65,6 +70,7 @@ async function main() {
       name: x.n,
       host: x.h,
       publicQuotes: x.q,
+      observedDays: x.obs || 0,
       models: x.ml,
       checkedAt: x.t,
       detailUrl: BASE_URL + x.d + '?utm_source=cli_list&utm_campaign=g1030-20',
@@ -76,6 +82,7 @@ async function main() {
       matchedStableCount: filtered.length,
       showing: rows.length,
       items: rows,
+      boundaryNote: BOUNDARY_NOTE,
       fullBoardUrl: BASE_URL + '/alive?utm_source=cli_list&utm_campaign=g1030-20'
     }, null, 2));
     return;
@@ -84,7 +91,7 @@ async function main() {
   if (cmd === 'check') {
     const q = (args[1] || '').trim().toLowerCase();
     if (!q) {
-      console.error('Error: please provide a domain or provider name, e.g. jvlang-relay check kfcv50.link');
+      console.error('Error: please provide a domain or provider name, e.g. jvlang-relay-cli check kfcv50.link');
       process.exit(1);
     }
     const match = (list, status) => list
@@ -95,19 +102,22 @@ async function main() {
         name: x.n,
         host: x.h,
         publicQuotes: x.q || 0,
-        consecutiveFailDays: x.fail || 0,
+        observedDays: x.obs || 0,
+        failedDays: x.fail || 0,
         detailUrl: BASE_URL + x.d + '?utm_source=cli_check&utm_campaign=g1030-20',
         directUrl: status === 'stable' && x.o ? BASE_URL + x.o : undefined
       }));
     const results = [
       ...match(stable, 'stable'),
-      ...match(recovering, 'recovering'),
-      ...match(warning, 'outage_warning')
+      ...match(recentIssue, 'recent_issue'),
+      ...match(warning, 'outage_warning'),
+      ...match(insufficient, 'insufficient_evidence')
     ];
     console.log(JSON.stringify({
       day: data.day,
       query: q,
       matches: results,
+      boundaryNote: BOUNDARY_NOTE,
       verifyLiveUrl: BASE_URL + '/alive?utm_source=cli_check&utm_campaign=g1030-20'
     }, null, 2));
     return;

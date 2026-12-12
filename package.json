@@ -1,9 +1,10 @@
 {
   "name": "jvlang-relay-cli",
-  "version": "2026.12.11",
-  "description": "Zero-dependency CLI & read-only MCP Server for daily uptime, scam-outage alerts, and public quote counts across 775+ AI API relay providers (Claude / Codex / GPT-5 / Gemini / DeepSeek). Powered by jvlangai.com.",
+  "version": "2026.12.12",
+  "description": "Zero-dependency CLI & read-only MCP Server for daily website reachability, consecutive outage alerts, and public quote counts across 776 AI API relay providers (jvlangai.com).",
   "type": "module",
   "bin": {
+    "jvlang-relay-cli": "./bin/cli.mjs",
     "jvlang-relay": "./bin/cli.mjs",
     "jvlang-relay-mcp": "./bin/mcp.mjs"
   },

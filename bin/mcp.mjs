@@ -3,11 +3,13 @@ import readline from 'node:readline';
 
 const ALIVE_URL = 'https://jvlangai.com/assets/v2/data/alive.json';
 const BASE_URL = 'https://jvlangai.com';
+const VERSION = '2026.12.12';
+const BOUNDARY_NOTE = 'Website reachability or public quote sync does not guarantee API call success, billing parity, or fund safety; a single outage does not confirm an exit scam.';
 let cache = { at: 0, data: null };
 
 async function getAliveData() {
   if (cache.data && Date.now() - cache.at < 300000) return cache.data;
-  const res = await fetch(ALIVE_URL, { headers: { 'User-Agent': 'jvlang-relay-mcp/2026.12.11' } });
+  const res = await fetch(ALIVE_URL, { headers: { 'User-Agent': `jvlang-relay-mcp/${VERSION}` } });
   if (!res.ok) throw new Error('Failed to fetch alive snapshot: HTTP ' + res.status);
   const data = await res.json();
   cache = { at: Date.now(), data };
@@ -17,12 +19,12 @@ async function getAliveData() {
 const TOOLS = [
   {
     name: 'get_relay_summary',
-    description: 'Return daily uptime summary across 775+ monitored AI API relay providers (online count, survival rate, outage warning count).',
+    description: 'Return daily website reachability summary across monitored AI API relay providers (stable, recent issue, consecutive outage warning, and insufficient evidence counts).',
     inputSchema: { type: 'object', properties: {}, additionalProperties: false }
   },
   {
     name: 'list_stable_relays',
-    description: 'List currently online AI API relay providers filtered by model family (claude, gpt, gemini, deepseek).',
+    description: 'List currently reachable AI API relay providers filtered by model family (claude, gpt, gemini, deepseek).',
     inputSchema: {
       type: 'object',
       properties: {
@@ -33,7 +35,7 @@ const TOOLS = [
   },
   {
     name: 'check_relay_domain',
-    description: 'Check whether a specific AI API relay domain or provider name is online or listed under consecutive outage warnings.',
+    description: 'Check whether a specific AI API relay domain or provider name is currently reachable, has recent issues, is under consecutive outage warning, or has insufficient probe evidence.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -57,7 +59,7 @@ async function handleRequest(req) {
       result: {
         protocolVersion: '2024-11-05',
         capabilities: { tools: {} },
-        serverInfo: { name: 'jvlang-relay-mcp', version: '2026.12.11' }
+        serverInfo: { name: 'jvlang-relay-mcp', version: VERSION }
       }
     });
   }
@@ -70,9 +72,10 @@ async function handleRequest(req) {
     const args = (params && params.arguments) || {};
     const data = await getAliveData();
     const stable = data.s || [];
-    const recovering = data.r || [];
+    const recentIssue = data.r || [];
     const warning = data.w || [];
-    const total = stable.length + recovering.length + warning.length;
+    const insufficient = data.u || [];
+    const total = stable.length + recentIssue.length + warning.length + insufficient.length;
 
     let payload;
     if (name === 'get_relay_summary') {
@@ -81,8 +84,10 @@ async function handleRequest(req) {
         totalMonitored: total,
         stableOnline: stable.length,
         survivalRatePct: total ? Number(((stable.length / total) * 100).toFixed(1)) : 0,
-        recovering: recovering.length,
+        recentIssue: recentIssue.length,
         outageWarning: warning.length,
+        insufficientEvidence: insufficient.length,
+        boundaryNote: BOUNDARY_NOTE,
         sourceUrl: BASE_URL + '/alive?utm_source=mcp_server&utm_campaign=g1030-20'
       };
     } else if (name === 'list_stable_relays') {
@@ -97,10 +102,12 @@ async function handleRequest(req) {
           name: x.n,
           host: x.h,
           publicQuotes: x.q,
+          observedDays: x.obs || 0,
           models: x.ml,
           detailUrl: BASE_URL + x.d + '?utm_source=mcp_server&utm_campaign=g1030-20',
           directUrl: x.o ? BASE_URL + x.o : BASE_URL + x.d
         })),
+        boundaryNote: BOUNDARY_NOTE,
         fullBoardUrl: BASE_URL + '/alive?utm_source=mcp_server&utm_campaign=g1030-20'
       };
     } else if (name === 'check_relay_domain') {
@@ -113,13 +120,20 @@ async function handleRequest(req) {
           name: x.n,
           host: x.h,
           publicQuotes: x.q || 0,
-          consecutiveFailDays: x.fail || 0,
+          observedDays: x.obs || 0,
+          failedDays: x.fail || 0,
           detailUrl: BASE_URL + x.d + '?utm_source=mcp_server&utm_campaign=g1030-20'
         }));
       payload = {
         day: data.day,
         query: q,
-        matches: [...pick(stable, 'stable'), ...pick(recovering, 'recovering'), ...pick(warning, 'outage_warning')],
+        matches: [
+          ...pick(stable, 'stable'),
+          ...pick(recentIssue, 'recent_issue'),
+          ...pick(warning, 'outage_warning'),
+          ...pick(insufficient, 'insufficient_evidence')
+        ],
+        boundaryNote: BOUNDARY_NOTE,
         sourceUrl: BASE_URL + '/alive?utm_source=mcp_server&utm_campaign=g1030-20'
       };
     } else {
