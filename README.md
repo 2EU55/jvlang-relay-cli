@@ -1,5 +1,7 @@
 # jvlang-relay-cli · AI API 中转站存活查询 CLI & 只读 MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-2eu55-jvlang-relay-cli-cbb37122/badge.svg)](https://www.tensorblock.co/mcp/servers/github-2eu55-jvlang-relay-cli-cbb37122)
+
 零依赖 Node.js（`>=18`）命令行与只读 MCP Server，直接读取 [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_cli&utm_campaign=g1030-20) 每日公开巡检快照，帮助开发者在终端、Claude Code、Cursor、Windsurf 或工作流中快速核实第三方 AI API 中转站官网可达状态与连续失联记录。
 
 > **2026-12-12 公开快照（`alive.json` 实测口径）**：共跟踪 **776 家**中转站，其中 **356 家稳定可达**、**7 家本周新失联**、**410 家连续失联预警**、**3 家证据不足（未探测）**。
