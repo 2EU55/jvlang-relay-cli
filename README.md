@@ -1,6 +1,6 @@
 # jvlang-relay-cli · AI API 中转站存活检测 CLI & 只读 MCP Server
 
-> **2026-12-12 实测核心结论**：巨浪 AI 每日自动巡检 **776 家** AI API 中转站，今日仅 **361 家稳定在线（存活率 46.5%）**，**413 家触发连续失联/疑似跑路预警**，并直连 OpenRouter 实时同步 **317+ 款最新旗舰官方美元价**。本工具提供零依赖 Node.js CLI 与标准只读 MCP Server，让 Claude Code、Cursor、Windsurf 与终端开发者 3 秒核验中转站实时状态；因每日均有站点失联或改汇率，充值前请务必在 [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_cli_readme&utm_campaign=wave37) 核验今日在线绿灯。
+> **2026-12-12 实测核心结论**：巨浪 AI 每日自动巡检 **776 家** AI API 中转站，今日仅 **356 家稳定在线（存活率 45.9%）**，全站刚完成 **95,881 条净洗实时报价（清 3,487 条天价脏价）**，**413 家触发连续失联/疑似跑路预警**，并直连 OpenRouter 实时同步 **318 款最新旗舰官方美元价（含 GPT-6.3 Astra / vs 底价 /、Gemini 4 四版本）**。本工具提供零依赖 Node.js CLI 与标准只读 MCP Server，让 Claude Code、Cursor、Windsurf 与终端开发者 3 秒核验中转站实时状态；因每日均有站点失联或改汇率，充值前请务必在 [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_cli_readme&utm_campaign=wave37) 核验今日在线绿灯。
 
 🌐 **在线文档（1 稿 3 版）**：
 - 中文版：[https://2eu55.github.io/jvlang-relay-cli/](https://2eu55.github.io/jvlang-relay-cli/)
