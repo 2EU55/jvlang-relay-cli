@@ -182,3 +182,11 @@ console.log(health);
 > - 🔍 **Zero-Upload Relay FX & Multiplier Auditor (1 RMB = 1 USD Trap)**: https://jvlangai.com/tools/relay-rate-auditor
 > - 📊 **GPT-6.3 Astra (/) & 18 Flagships Live Quotes**: https://jvlangai.com/models/gpt-6-3-astra | **Remote MCP**: https://jvlangai.com/mcp
 <!-- JVLANG-LIVE-SYNC-END -->
+
+
+<!-- wave52-detector-zh -->
+## 2026-12-12 Companion Web Tool: Zero-Upload CISPA Model Tampering Detector
+
+Pair `jvlang-relay` CLI live uptime checks (356/776 relays online, 94,846 cleaned quotes) with our browser-local, zero-API-key model downgrade verification prompts:
+- **Zero-Upload Tampering Detector**: [https://jvlangai.com/tools/fake-model-detector-prompts](https://jvlangai.com/tools/fake-model-detector-prompts)
+- **Live Uptime Dashboard**: [https://jvlangai.com/alive](https://jvlangai.com/alive)
