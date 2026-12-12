@@ -1,5 +1,9 @@
 # jvlang-relay-cli · AI API 中转站存活检测 CLI & 只读 MCP Server
 
+<!-- JVLANG_W54_SYNC -->
+> **2026-12-12 Live Telemetry (776 Relays · 356 Online 45.9%)**: [GPT-6.3 Astra ($8/$40) Live Quotes](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_readme&utm_campaign=g1030-14) · [Gemini 4 Argon 12/15 Sunset Alternatives](https://jvlangai.com/models/gemini-4-neon?utm_source=github_readme&utm_campaign=g1030-14) · [26.9KB Zero-Upload Anti-Nerf Detector](https://jvlangai.com/tools/fake-model-detector-prompts?utm_source=github_readme&utm_campaign=g1030-14) · [776-Relay Green-Light Board (/alive)](https://jvlangai.com/alive?utm_source=github_readme&utm_campaign=g1030-14)
+<!-- /JVLANG_W54_SYNC -->
+
 > **2026-12-12 实测核心结论**：巨浪 AI 每日自动巡检 **776 家** AI API 中转站，今日仅 **356 家稳定在线（存活率 45.9%）**，全站刚完成 **95,881 条净洗实时报价（清 3,487 条天价脏价）**，**413 家触发连续失联/疑似跑路预警**，并直连 OpenRouter 实时同步 **318 款最新旗舰官方美元价（含 GPT-6.3 Astra / vs 底价 /、Gemini 4 四版本）**。本工具提供零依赖 Node.js CLI 与标准只读 MCP Server，让 Claude Code、Cursor、Windsurf 与终端开发者 3 秒核验中转站实时状态；因每日均有站点失联或改汇率，充值前请务必在 [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_cli_readme&utm_campaign=wave37) 核验今日在线绿灯。
 
 🌐 **在线文档（1 稿 3 版）**：
