@@ -190,3 +190,10 @@ console.log(health);
 Pair `jvlang-relay` CLI live uptime checks (356/776 relays online, 94,846 cleaned quotes) with our browser-local, zero-API-key model downgrade verification prompts:
 - **Zero-Upload Tampering Detector**: [https://jvlangai.com/tools/fake-model-detector-prompts](https://jvlangai.com/tools/fake-model-detector-prompts)
 - **Live Uptime Dashboard**: [https://jvlangai.com/alive](https://jvlangai.com/alive)
+
+<!-- jvlang-wave53-tools -->
+## 2026-12-12 New Zero-Upload Developer Tools (jvlangai.com)
+- **MCP Context Token Tax Calculator (50K–95K Schema Overhead vs 85% Prompt Cache)**: https://jvlangai.com/tools/mcp-token-tax-calc?utm_source=github&utm_campaign=g1030-18
+- **n8n / Dify / Open WebUI / LobeChat 404 & 429 LiteLLM Failover Configurator**: https://jvlangai.com/tools/workflow-relay-config?utm_source=github&utm_campaign=g1030-18
+- **30s Anti-Downgrade Blind Model Detector**: https://jvlangai.com/tools/fake-model-detector-prompts?utm_source=github&utm_campaign=g1030-18
+- **Live 356/776 LLM Relay Uptime & New Flagships (GPT-6.3 Astra / Gemini 4 / Claude 5.5)**: https://jvlangai.com/alive?utm_source=github&utm_campaign=g1030-18
